@@ -34,7 +34,7 @@ services:
     networks: [control-plane]
 
   clamav:
-    image: clamav/clamav:1.5.4
+    image: clamav/clamav:1.5.5
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
